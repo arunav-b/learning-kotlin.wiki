@@ -1,19 +1,55 @@
-Learn Kotlin here 
+# Learning Kotlin
+>
+> Kotlin is a statically typed, fluent & elegant programming language that compiles to Java or JavaScript. 
+> For a very quick start to Kotlin follow these links -
+>
+> - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
+> - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
+> - [Coding Conventions](https://kotlinlang.org/docs/reference/coding-conventions.html)
+>
+> This document is split into 6 parts - 
+>   A. Introduction to Kotlin
+>   B. Object Oriented Kotlin
+>   C. Functional Kotlin
+>   D. DSLs using Kotlin
+>   E. Async Programming using Kotlin
+>   F. Interoperability & Testing 
+> 
+> My takeaways from Kotlin till now when compared to Java -
+>
+>   Key features: 
+>    1. **null-safe** language - usage of nullable type - safe-call & elvis operators
+>    2. **No checked exception** - Reduces clutter in code
+>    3. **Extension Functions**
+>    4. **Creating DSLs** using `infix` notation & lambda extensions
+>    5. **Delegation**
+>    6. **Coroutines**
+>
+>   Some more useful features:
+>    1. Object destructuring
+>    2. Using `data` class accompanied by _copy()_ method 
+>    3. Smart casting
+>    4. Using _default & named parameters_ in functions
+>  
 
-# Introduction to Kotlin
+## Part 1 - Introduction to Kotlin
 
-## [Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
-## Functions
-## Collections
-## Type safety & null handling
-## Generics 
+### [Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
+### Functions
+### Collections
+### Type safety & null handling
+### Generics 
 
-# Object Oriented Kotlin
+## Part 2 - Object Oriented Kotlin
 
-# Functional Kotlin
+### Classes & Objects
+### Inheritance
+### Delegates
 
-# DSLs using Kotlin
+## Part 3 - Functional Kotlin
 
-# Async Programming using Kotlin
+## Part 4 - DSLs using Kotlin
 
-# Interoperability & Testing 
+## Part 5 - Async Programming using Kotlin
+
+## Part 6 - Interoperability & Testing 
