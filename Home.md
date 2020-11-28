@@ -32,6 +32,8 @@
 >    4. Using _default & named parameters_ in functions
 >  
 
+<br/>
+
 ## Part 1 - Introduction to Kotlin
 
 ### [Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
