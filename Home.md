@@ -7,7 +7,7 @@
 > - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
 > - [Coding Conventions](https://kotlinlang.org/docs/reference/coding-conventions.html)
 >
-> This document is split into 6 parts - 
+> This wiki is split into 6 sections - 
 >   - 1. Introduction to Kotlin
 >   - 2. Object Oriented Kotlin
 >   - 3. Functional Kotlin
@@ -15,22 +15,6 @@
 >   - 5. Async Programming using Kotlin
 >   - 6. Interoperability & Testing 
 > 
-> My takeaways from Kotlin till now when compared to Java -
->
->   Key features: 
->    1. **null-safe** language - usage of nullable type - safe-call & elvis operators
->    2. **No checked exception** - Reduces clutter in code
->    3. **Extension Functions**
->    4. **Creating DSLs** using `infix` notation & lambda extensions
->    5. **Delegation**
->    6. **Coroutines**
->
->   Some more useful features:
->    1. Object destructuring
->    2. Using `data` class accompanied by _copy()_ method 
->    3. Smart casting
->    4. Using _default & named parameters_ in functions
->  
 
 <br/>
 <br/>
@@ -67,3 +51,23 @@
 <br/>
 
 ## Part 6 - Interoperability & Testing 
+
+<br/>
+<br/>
+
+> My takeaways from Kotlin till now when compared to Java -
+>
+>   Key features: 
+>    1. **null-safe** language - usage of nullable type - safe-call & elvis operators
+>    2. **No checked exception** - Reduces clutter in code
+>    3. **Extension Functions**
+>    4. **Creating DSLs** using `infix` notation & lambda extensions
+>    5. **Delegation**
+>    6. **Coroutines**
+>
+>   Some more useful features:
+>    1. Object destructuring
+>    2. Using `data` class accompanied by _copy()_ method 
+>    3. Smart casting
+>    4. Using _default & named parameters_ in functions
+>  
