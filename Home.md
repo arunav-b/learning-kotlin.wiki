@@ -8,12 +8,12 @@
 > - [Coding Conventions](https://kotlinlang.org/docs/reference/coding-conventions.html)
 >
 > This document is split into 6 parts - 
->   A. Introduction to Kotlin
->   B. Object Oriented Kotlin
->   C. Functional Kotlin
->   D. DSLs using Kotlin
->   E. Async Programming using Kotlin
->   F. Interoperability & Testing 
+>   - 1. Introduction to Kotlin
+>   - 2. Object Oriented Kotlin
+>   - 3. Functional Kotlin
+>   - 4. DSLs using Kotlin
+>   - 5. Async Programming using Kotlin
+>   - 6. Interoperability & Testing 
 > 
 > My takeaways from Kotlin till now when compared to Java -
 >
