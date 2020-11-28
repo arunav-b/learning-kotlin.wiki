@@ -2,7 +2,7 @@ Learn Kotlin here
 
 # Introduction to Kotlin
 
-## Basics 
+## [Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
 ## Functions
 ## Collections
 ## Type safety & null handling
