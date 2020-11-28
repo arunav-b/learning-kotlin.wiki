@@ -33,14 +33,18 @@
 >  
 
 <br/>
+<br/>
 
 ## Part 1 - Introduction to Kotlin
 
 ### [Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
-### Functions
-### Collections
-### Type safety & null handling
-### Generics 
+### [Functions]()
+### [Collections]()
+### [Type safety & null handling]()
+### [Generics]()
+
+<br/>
+
 
 ## Part 2 - Object Oriented Kotlin
 
@@ -48,10 +52,18 @@
 ### Inheritance
 ### Delegates
 
+<br/>
+
 ## Part 3 - Functional Kotlin
+
+<br/>
 
 ## Part 4 - DSLs using Kotlin
 
+<br/>
+
 ## Part 5 - Async Programming using Kotlin
+
+<br/>
 
 ## Part 6 - Interoperability & Testing 
