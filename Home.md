@@ -21,20 +21,20 @@
 
 ## Part 1 - Introduction to Kotlin
 
-### [Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
-### [Functions]()
-### [Collections]()
-### [Type safety & null handling]()
-### [Generics]()
+### [1.Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
+### [2.Functions](https://github.com/arunav-b/learning-kotlin/wiki/2.-Functions)
+### [3.Collections](https://github.com/arunav-b/learning-kotlin/wiki/3.-Collections)
+### [4.Type safety & null handling](https://github.com/arunav-b/learning-kotlin/wiki/4.-Type-safety-&-null-handling)
+### [5.Generics](https://github.com/arunav-b/learning-kotlin/wiki/5.-Generics)
 
 <br/>
 
 
 ## Part 2 - Object Oriented Kotlin
 
-### Classes & Objects
-### Inheritance
-### Delegates
+### [6.Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/6.-Classes-&-Objects)
+### [7.Inheritance](https://github.com/arunav-b/learning-kotlin/wiki/7.-Inheritance)
+### [8.Delegates](https://github.com/arunav-b/learning-kotlin/wiki/8.-Delegates)
 
 <br/>
 
