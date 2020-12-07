@@ -40,8 +40,8 @@
 
 ## Part 3 - Functional Kotlin
 
-### [9. Functional programming with Lambdas](https://github.com/arunav-b/learning-kotlin/wiki/08.-Delegates)
-### [10. Iterators and Sequences](https://github.com/arunav-b/learning-kotlin/wiki/08.-Delegates)
+### [9. Functional programming with Lambdas](https://github.com/arunav-b/learning-kotlin/wiki/09.-Functional)
+### [10. Iterators and Sequences](https://github.com/arunav-b/learning-kotlin/wiki/10.-Iterators-&-Sequences)
 
 <br/>
 
