@@ -21,28 +21,31 @@
 
 ## Part 1 - Introduction to Kotlin
 
-### [1. Basics](https://github.com/arunav-b/learning-kotlin/wiki/1.-Basics) 
-### [2. Functions](https://github.com/arunav-b/learning-kotlin/wiki/2.-Functions)
-### [3. Collections](https://github.com/arunav-b/learning-kotlin/wiki/3.-Collections)
-### [4. Type safety & null handling](https://github.com/arunav-b/learning-kotlin/wiki/4.-Type-safety-&-null-handling)
-### [5. Generics](https://github.com/arunav-b/learning-kotlin/wiki/5.-Generics)
+### [1. Basics](https://github.com/arunav-b/learning-kotlin/wiki/01.-Basics) 
+### [2. Functions](https://github.com/arunav-b/learning-kotlin/wiki/02.-Functions)
+### [3. Collections](https://github.com/arunav-b/learning-kotlin/wiki/03.-Collections)
+### [4. Type safety & null handling](https://github.com/arunav-b/learning-kotlin/wiki/04.-Type-safety-&-null-handling)
+### [5. Generics](https://github.com/arunav-b/learning-kotlin/wiki/05.-Generics)
 
 <br/>
 
 
 ## Part 2 - Object Oriented Kotlin
 
-### [6. Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/6.-Classes-&-Objects)
-### [7. Inheritance](https://github.com/arunav-b/learning-kotlin/wiki/7.-Inheritance)
-### [8. Delegates](https://github.com/arunav-b/learning-kotlin/wiki/8.-Delegates)
+### [6. Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/06.-Classes-&-Objects)
+### [7. Inheritance](https://github.com/arunav-b/learning-kotlin/wiki/07.-Inheritance)
+### [8. Delegates](https://github.com/arunav-b/learning-kotlin/wiki/08.-Delegates)
 
 <br/>
 
 ## Part 3 - Functional Kotlin
 
+### [9. Functional programming with Lambdas](https://github.com/arunav-b/learning-kotlin/wiki/08.-Delegates)
+### [10. Iterators and Sequences](https://github.com/arunav-b/learning-kotlin/wiki/08.-Delegates)
+
 <br/>
 
-## Part 4 - DSLs using Kotlin
+## Part 4 - Fluent, Elegant & Efficient Kotlin
 
 <br/>
 
@@ -50,7 +53,11 @@
 
 <br/>
 
-## Part 6 - Interoperability & Testing 
+## Part 6 - Interoperability
+
+<br/>
+
+## Part 7 - Metaprogramming and other useful constructs
 
 <br/>
 <br/>
