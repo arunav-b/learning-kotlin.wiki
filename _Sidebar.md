@@ -1,31 +1,33 @@
+## [Home](https://github.com/arunav-b/learning-kotlin/wiki)
+
 ## Introduction
-- [Basics](https://github.com/arunav-b/learning-kotlin/wiki/01.-Basics)
-- [Functions](https://github.com/arunav-b/learning-kotlin/wiki/02.-Functions)
-- [Collections](https://github.com/arunav-b/learning-kotlin/wiki/03.-Collections)
-- [Type safety & null handling](https://github.com/arunav-b/learning-kotlin/wiki/04.-Type-safety-&-null-handling)
-- [Generics](https://github.com/arunav-b/learning-kotlin/wiki/05.-Generics)
+- [Basics](https://github.com/arunav-b/learning-kotlin/wiki/Basics)
+- [Functions](https://github.com/arunav-b/learning-kotlin/wiki/Functions)
+- [Collections](https://github.com/arunav-b/learning-kotlin/wiki/Collections)
+- [Type safety & null handling](https://github.com/arunav-b/learning-kotlin/wiki/Type-safety-&-null-handling)
+- [Generics](https://github.com/arunav-b/learning-kotlin/wiki/Generics)
 
 ## Object Oriented 
-- [Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/06.-Classes-&-Objects)
-- [Inheritance](https://github.com/arunav-b/learning-kotlin/wiki/07.-Inheritance)
-- [Delegates](https://github.com/arunav-b/learning-kotlin/wiki/08.-Delegates)
+- [Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/Classes-&-Objects)
+- [Inheritance](https://github.com/arunav-b/learning-kotlin/wiki/Inheritance)
+- [Delegates](https://github.com/arunav-b/learning-kotlin/wiki/Delegates)
 
 ## Functional
-- [Functional](https://github.com/arunav-b/learning-kotlin/wiki/09.-Functional)
-- [Iterators & Sequences](https://github.com/arunav-b/learning-kotlin/wiki/10.-Iterators-&-Sequences)
+- [Functional](https://github.com/arunav-b/learning-kotlin/wiki/Functional)
+- [Iterators & Sequences](https://github.com/arunav-b/learning-kotlin/wiki/Iterators-&-Sequences)
 
 ## Fluent & Elegant
-- Fluency
-- DSLs
-- Recursion
+- [Fluency](https://github.com/arunav-b/learning-kotlin/wiki/Fluency)
+- [DSLs](https://github.com/arunav-b/learning-kotlin/wiki/DSLs)
+- [Recursion](https://github.com/arunav-b/learning-kotlin/wiki/Recursion)
 
 ## Async
-- Coroutines
-- Async programming
+- [Coroutines](https://github.com/arunav-b/learning-kotlin/wiki/Coroutines)
+- [Async programming](https://github.com/arunav-b/learning-kotlin/wiki/Async-programming)
 
 ## Java Interop
-- Interoperability
+- [Interoperability](https://github.com/arunav-b/learning-kotlin/wiki/Interoperability)
 
 ## Metaprogramming & other useful constructs
-- Metaprogramming
-- Useful Constructs
+- [Metaprogramming](https://github.com/arunav-b/learning-kotlin/wiki/Metaprogramming)
+- [Useful Constructs](https://github.com/arunav-b/learning-kotlin/wiki/Useful-Constructs)
