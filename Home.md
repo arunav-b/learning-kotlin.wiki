@@ -29,7 +29,6 @@
 
 <br/>
 
-
 ## Part 2 - Object Oriented Kotlin
 
 ### [6. Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/Classes-&-Objects)
@@ -47,17 +46,29 @@
 
 ## Part 4 - Fluent, Elegant & Efficient Kotlin
 
+### [Fluency](https://github.com/arunav-b/learning-kotlin/wiki/Fluency)
+### [DSLs](https://github.com/arunav-b/learning-kotlin/wiki/DSLs)
+### [Recursion](https://github.com/arunav-b/learning-kotlin/wiki/Recursion)
+
 <br/>
 
 ## Part 5 - Async Programming using Kotlin
+
+### [Coroutines](https://github.com/arunav-b/learning-kotlin/wiki/Coroutines)
+### [Async programming](https://github.com/arunav-b/learning-kotlin/wiki/Async-programming)
 
 <br/>
 
 ## Part 6 - Interoperability
 
+### [Interoperability](https://github.com/arunav-b/learning-kotlin/wiki/Interoperability)
+
 <br/>
 
 ## Part 7 - Metaprogramming and other useful constructs
+
+### [Metaprogramming](https://github.com/arunav-b/learning-kotlin/wiki/Metaprogramming)
+### [Useful Constructs](https://github.com/arunav-b/learning-kotlin/wiki/Useful-Constructs)
 
 <br/>
 <br/>
