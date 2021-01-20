@@ -21,27 +21,27 @@
 
 ## Part 1 - Introduction to Kotlin
 
-### [1. Basics](https://github.com/arunav-b/learning-kotlin/wiki/01.-Basics) 
-### [2. Functions](https://github.com/arunav-b/learning-kotlin/wiki/02.-Functions)
-### [3. Collections](https://github.com/arunav-b/learning-kotlin/wiki/03.-Collections)
-### [4. Type safety & null handling](https://github.com/arunav-b/learning-kotlin/wiki/04.-Type-safety-&-null-handling)
-### [5. Generics](https://github.com/arunav-b/learning-kotlin/wiki/05.-Generics)
+### [1. Basics](https://github.com/arunav-b/learning-kotlin/wiki/Basics) 
+### [2. Functions](https://github.com/arunav-b/learning-kotlin/wiki/Functions)
+### [3. Collections](https://github.com/arunav-b/learning-kotlin/wiki/Collections)
+### [4. Type safety & null handling](https://github.com/arunav-b/learning-kotlin/wiki/Type-safety-&-null-handling)
+### [5. Generics](https://github.com/arunav-b/learning-kotlin/wiki/Generics)
 
 <br/>
 
 
 ## Part 2 - Object Oriented Kotlin
 
-### [6. Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/06.-Classes-&-Objects)
-### [7. Inheritance](https://github.com/arunav-b/learning-kotlin/wiki/07.-Inheritance)
-### [8. Delegates](https://github.com/arunav-b/learning-kotlin/wiki/08.-Delegates)
+### [6. Classes & Objects](https://github.com/arunav-b/learning-kotlin/wiki/Classes-&-Objects)
+### [7. Inheritance](https://github.com/arunav-b/learning-kotlin/wiki/Inheritance)
+### [8. Delegates](https://github.com/arunav-b/learning-kotlin/wiki/Delegates)
 
 <br/>
 
 ## Part 3 - Functional Kotlin
 
-### [9. Functional programming with Lambdas](https://github.com/arunav-b/learning-kotlin/wiki/09.-Functional)
-### [10. Iterators and Sequences](https://github.com/arunav-b/learning-kotlin/wiki/10.-Iterators-&-Sequences)
+### [9. Functional programming with Lambdas](https://github.com/arunav-b/learning-kotlin/wiki/Functional)
+### [10. Iterators and Sequences](https://github.com/arunav-b/learning-kotlin/wiki/Iterators-&-Sequences)
 
 <br/>
 
